@@ -1,0 +1,129 @@
+:root {
+  --bg: #0b1120;
+  --card: #111827;
+  --text: #e5e7eb;
+  --accent: #22d3ee;
+  --success: #22c55e;
+  --error: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle, #0f172a 0%, #0b1120 50%, #0b0f1a 100%);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  color: #9ca3af;
+  margin-top: 0.25rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #1f2937;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  margin-bottom: 1rem;
+}
+
+.auth {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+input,
+textarea,
+button {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+  border-radius: 10px;
+  border: 1px solid #1f2937;
+  background: #0f172a;
+  color: var(--text);
+}
+
+button {
+  background: linear-gradient(90deg, #22d3ee, #6366f1);
+  color: #0b1120;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(34, 211, 238, 0.35);
+}
+
+.guess-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.5rem;
+}
+
+.guesses {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.guess-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65rem;
+  border-radius: 12px;
+  background: #0b1120;
+  border: 1px solid #1f2937;
+  font-weight: 700;
+  text-align: center;
+}
+
+.badge.ok {
+  background: #0f2016;
+  border-color: #14532d;
+  color: var(--success);
+}
+
+.badge.off {
+  background: #1f2937;
+  color: #9ca3af;
+}
+
+.status {
+  text-align: center;
+  min-height: 1.5rem;
+  color: #9ca3af;
+}
+
+#admin-panel textarea {
+  min-height: 70px;
+  resize: vertical;
+}

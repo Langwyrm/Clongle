@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clongle - Daily Conlang Guess</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <h1>Clongle</h1>
+        <p class="subtitle">Guess the conlang in six tries.</p>
+      </header>
+      <section class="auth">
+        <div class="card">
+          <h2>Sign Up</h2>
+          <form id="signup-form">
+            <input type="text" id="signup-username" placeholder="Username" required minlength="3" maxlength="24" />
+            <input type="password" id="signup-password" placeholder="Password" required minlength="8" maxlength="64" />
+            <button type="submit">Create account</button>
+          </form>
+        </div>
+        <div class="card">
+          <h2>Login</h2>
+          <form id="login-form">
+            <input type="text" id="login-username" placeholder="Username" required />
+            <input type="password" id="login-password" placeholder="Password" required />
+            <button type="submit">Login</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="game card">
+        <h2>Today's Sample</h2>
+        <p><strong>Script:</strong> <span id="script"></span></p>
+        <p><strong>Romanization:</strong> <span id="romanization"></span></p>
+        <p><strong>IPA:</strong> <span id="ipa"></span></p>
+        <form id="guess-form" class="guess-form">
+          <input type="text" id="guess-project" placeholder="Project" required />
+          <input type="text" id="guess-creator" placeholder="Creator" required />
+          <input type="text" id="guess-family" placeholder="Language family" required />
+          <input type="text" id="guess-conlang" placeholder="Conlang" required />
+          <button type="submit">Submit guess</button>
+        </form>
+        <div class="guesses" id="guesses"></div>
+      </section>
+
+      <section class="card" id="admin-panel" hidden>
+        <h2>Admin: Add Entry</h2>
+        <form id="entry-form" class="guess-form">
+          <input type="text" id="entry-project" placeholder="Project" required />
+          <input type="text" id="entry-creator" placeholder="Creator" required />
+          <input type="text" id="entry-family" placeholder="Language family" required />
+          <input type="text" id="entry-conlang" placeholder="Conlang" required />
+          <textarea id="entry-script" placeholder="Native script sample" required></textarea>
+          <input type="text" id="entry-romanization" placeholder="Romanization" required />
+          <input type="text" id="entry-ipa" placeholder="IPA" required />
+          <button type="submit">Add entry</button>
+        </form>
+      </section>
+
+      <p id="status" class="status"></p>
+    </main>
+    <script src="/main.js"></script>
+  </body>
+</html>
